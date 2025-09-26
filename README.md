@@ -1,2 +1,2 @@
 # Crispy-Cheese
-hi guys please like this because im new 
+Hi im new 
